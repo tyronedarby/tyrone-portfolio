@@ -1,6 +1,6 @@
 # Tyrone Darby | Developer Portfolio
 
-A personal portfolio website showcasing Tyrone Darby's Java backend development projects, software quality assurance experience, and computer science background. It gives recruiters, engineering teams, and collaborators a place to explore his work, download his resume, and get in touch.
+A personal portfolio website showcasing Tyrone Darby's Java backend development projects, software quality assurance experience, and computer science background. It gives recruiters, engineering teams, and collaborators a place to explore my work, download my resume, and get in touch.
 
 The design pairs an illustrated profile portrait with an ink-blue, white, and lavender palette, clear typography, and responsive layouts for desktop and mobile.
 
