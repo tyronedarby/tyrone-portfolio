@@ -53,6 +53,28 @@
           <p>Database design, mobile experiences, and the engineering behind them.</p>
         </div>
         <div class="repository-grid">
+          <article class="repository-project repository-project-live" aria-labelledby="oracle-title">
+            <div class="oracle-overview">
+              <div class="repository-label"><span class="repository-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5L16 8Z"/></svg></span><span>Live community web application</span></div>
+              <h4 id="oracle-title">Grand Line Oracle</h4>
+              <p>A One Piece fan community where readers share theories, discuss chapters, explore mysteries, and make predictions using virtual berries. Public browsing leads into member publishing, personal wallets, and bounty-based rankings.</p>
+              <div class="tags" aria-label="Technologies"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>Blade</span><span>JavaScript</span></div>
+              <div class="repository-actions">
+                <a class="button primary" href="https://grandlineoracle.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Grand Line Oracle website">Visit website</a>
+                <a class="text-link" href="https://github.com/tyronedarby/Grand-Line-Oracle" target="_blank" rel="noopener noreferrer" aria-label="View Grand Line Oracle source on GitHub">View source on GitHub</a>
+              </div>
+            </div>
+            <div class="oracle-engineering">
+              <h5>Behind the community</h5>
+              <ul class="project-highlights">
+                <li>Member accounts, publishing, comments, and bookmarks</li>
+                <li>Yes/No and multiple-choice prediction markets</li>
+                <li>Virtual-wallet settlement and refund records</li>
+                <li>Wiki citations, evidence images, and spoiler preferences</li>
+              </ul>
+              <details><summary>Inside the build <span aria-hidden="true">+</span></summary><p>A Laravel application with Blade views and Eloquent models backed by MySQL. Prediction settlement uses database transactions and row locks to update virtual wallets and record payouts or refunds. A cached Wiki API service validates cited articles. The repository includes PHPUnit feature tests for accounts, publishing, settlement, and community interactions.</p></details>
+            </div>
+          </article>
           <article class="repository-project" aria-labelledby="finance-title">
             <div class="repository-label"><span class="repository-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg></span><span>Database-backed web application</span></div>
             <h4 id="finance-title">Personal Finance &amp;<br>Budget Management</h4>

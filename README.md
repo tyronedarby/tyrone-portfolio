@@ -31,6 +31,7 @@ A lightweight desktop task manager built with Java, JavaFX, and CSS. The project
 
 | Project | Focus | Technologies |
 | --- | --- | --- |
+| [Grand Line Oracle](https://github.com/tyronedarby/Grand-Line-Oracle) · [Live website](https://grandlineoracle.com/) | One Piece fan community with theories, chapter discussions, virtual-currency predictions, wallets, and rankings | PHP, Laravel, MySQL, Blade, JavaScript |
 | [Personal Finance & Budget Management](https://github.com/tyronedarby/Personal-Finance-and-Budget-Management-System) | Transaction management, category budgets, overspending queries, and relational modeling | Python, Flask, MySQL |
 | [Advanced JPA Relationship Mapping](https://github.com/tyronedarby/09-spring-boot-jpa-advanced-mappings) | Learning project exploring entity relationships, transactional persistence, and JPQL fetch joins | Java, Spring Boot, Hibernate, JPA |
 | [Budget Tracker Mobile](https://github.com/tyronedarby/budget-tracker-mobile) | Local transaction storage, spending charts, budget thresholds, and PDF reports | TypeScript, React Native, Expo, AsyncStorage |
