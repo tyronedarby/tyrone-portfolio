@@ -10,6 +10,7 @@ The design pairs an illustrated profile portrait with an ink-blue, white, and la
 - Featured projects with technology tags and expandable implementation details.
 - Professional experience at Youbloom and grouped technical skills.
 - Education and Spring Boot, Spring Framework, and Hibernate certification details.
+- Honors section featuring Georgia Southern University’s [Spring 2026 Dean’s List certificate](https://meritpages.com/certificates/5kzN0AjM8BjNxIjN5ITOxw3M5gzN2kTO/show_public).
 - Downloadable PDF resume and direct email, GitHub, and LinkedIn links.
 - Copy-email button with confirmation feedback and a fallback message.
 - Mobile navigation with keyboard support, a skip-to-content link, visible focus styles, and reduced-motion support.
